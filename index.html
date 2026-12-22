@@ -3,16 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Video</title>
+  <title>Coolbro website</title>
   <style>
-    html, body { margin: 0; height: 100%; background: #000; }
-    video { display: block; width: 100%; height: 100%; object-fit: contain; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #1b2735, #090a0f);
+    }
+    .frame {
+      width: 90vw;
+      padding: 12px;
+      background: #232b38;
+      border: 1px solid #3d4a5f;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    video {
+      display: block;
+      width: 100%;
+      max-height: 85vh;
+      border-radius: 8px;
+      background: #000;
+    }
   </style>
 </head>
 <body>
-  <video controls playsinline preload="metadata"
-    src="https://github.com/coolvro/coolvro.github.io/releases/download/v1/srcvideo.mp4">
-    Your browser does not support video.
-  </video>
+  <div class="frame">
+    <video controls playsinline preload="metadata"
+      src="https://github.com/coolvro/coolvro.github.io/releases/download/v1/val.im.so.tired.mp4">
+      Your browser does not support video.
+    </video>
+  </div>
 </body>
 </html>
